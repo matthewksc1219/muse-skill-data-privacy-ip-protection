@@ -1,0 +1,5 @@
+name: data_privacy_ip_protection
+title: 資料私隱與知識產權保護 Data Privacy & IP Protection
+description: 個人資料私隱、第三方供應商風險與知識產權保護檢查：收集最小化、用途同意、保存刪除、供應商與開源授權核實、秘密管理；適用於各程式、相簿檔案庫、機構網站同公開發布前把關。
+category: Privacy & IP
+include_in_prompt: true
